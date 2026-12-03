@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 require_once 'config/database.php';
 
 // Ambil setting sekolah
@@ -9,18 +9,18 @@ $setting = $setRes ? $setRes->fetch_assoc() : [];
 $documents = [
     [
         'file'        => 'akreditasi-2026-2031.pdf',
-        'periode'     => '2026 â€” 2031',
+        'periode'     => '2026/2031',
         'tahun_awal'  => 2026,
         'peringkat'   => null,
         'nomor'       => null,
         'ditetapkan'  => null,
         'berlaku'     => '2031',
         'status'      => 'Berlaku',
-        'catatan'     => 'Sertifikat akreditasi periode 2026 â€” 2031 sebagai dokumen akreditasi terbaru sekolah.',
+        'catatan'     => 'Sertifikat akreditasi periode 2026/2031 sebagai dokumen akreditasi terbaru sekolah.',
     ],
     [
         'file'        => 'akreditasi-2021-2026.pdf',
-        'periode'     => '2021 â€” 2026',
+        'periode'     => '2021/2026',
         'tahun_awal'  => 2021,
         'peringkat'   => 'A (Unggul)',
         'nomor'       => '1347/BAN-SM/SK/2021',
@@ -31,7 +31,7 @@ $documents = [
     ],
     [
         'file'        => 'akreditasi-2016-2021.pdf',
-        'periode'     => '2016 â€” 2021',
+        'periode'     => '2016/2021',
         'tahun_awal'  => 2016,
         'peringkat'   => null,
         'nomor'       => null,
@@ -42,7 +42,7 @@ $documents = [
     ],
     [
         'file'        => 'akreditasi-2010-2016.pdf',
-        'periode'     => '2010 â€” 2016',
+        'periode'     => '2010/2016',
         'tahun_awal'  => 2010,
         'peringkat'   => null,
         'nomor'       => null,
@@ -53,7 +53,7 @@ $documents = [
     ],
     [
         'file'        => 'akreditasi-2007-2010.pdf',
-        'periode'     => '2007 â€” 2010',
+        'periode'     => '2007/2010',
         'tahun_awal'  => 2007,
         'peringkat'   => null,
         'nomor'       => null,
@@ -76,7 +76,7 @@ $totalDocs = count(array_filter($documents, fn($d) => $d['ada']));
 function formatUkuran(?int $bytes): string
 {
     if ($bytes === null) {
-        return 'â€”';
+        return '-';
     }
     if ($bytes >= 1048576) {
         return number_format($bytes / 1048576, 1, ',', '.') . ' MB';
@@ -99,7 +99,7 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
     <?php endif; ?>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
     <link rel="stylesheet" href="css/style.css?v=1.1">
-    <link rel="stylesheet" href="css/akreditasi.css?v=1.0">
+    <link rel="stylesheet" href="css/akreditasi.css?v=1.1">
 </head>
 <body>
     <header>
@@ -168,8 +168,7 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
                     <h1>Data Akreditasi Sekolah</h1>
                     <p class="akre-lede">
                         Kumpulan sertifikat akreditasi <?= htmlspecialchars($siteName) ?> yang diterbitkan oleh
-                        Badan Akreditasi Nasional Sekolah/Madrasah. Seluruh dokumen tersedia dalam bentuk PDF asli
-                        dan dapat diunduh untuk keperluan verifikasi maupun arsip.
+                        Badan Akreditasi Nasional Sekolah/Madrasah.
                     </p>
                 </div>
 
