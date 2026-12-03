@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Akreditasi - SMA Negeri 1 Sumber</title>
+    <meta name="description" content="Arsip dokumen akreditasi SMA Negeri 1 Sumber periode 2007 hingga 2026. Tersedia dalam format PDF dan dapat diunduh.">
+    <link rel="icon" type="image/png" href="uploads/favicon.png">
+    <style>
+        :root{--primary:#2563eb;--primary-hover:#1d4ed8;--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#64748b;--border:#e2e8f0}
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+        .wrap{max-width:1080px;margin:0 auto;padding:0 2rem}
+        header{border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
+        .nav{max-width:1080px;margin:0 auto;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+        .brand{font-weight:800;font-size:1.1rem;letter-spacing:-.02em;color:var(--text)}
+        .brand small{display:block;font-size:.6rem;font-weight:400;color:#94a3b8;letter-spacing:0}
+        nav{display:flex;gap:.25rem;flex-wrap:wrap}
+        nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:.82rem;padding:.45rem .8rem;border-radius:6px}
+        nav a:hover{background:#f1f5f9;color:var(--primary)}
+        nav a.active{background:var(--primary);color:#fff}
+        main{padding:2.5rem 0 5rem}
+        .crumb{display:flex;gap:.5rem;font-size:.8rem;color:var(--muted);margin-bottom:2.5rem}
+        .crumb a{color:var(--muted);text-decoration:none}
+        .crumb a:hover{color:var(--primary)}
+        .intro{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:3rem;align-items:start;padding-bottom:2.5rem;border-bottom:1px solid var(--border)}
+        .eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:.9rem}
+        h1{font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;font-weight:800;margin-bottom:1rem}
+        .lede{font-size:.98rem;line-height:1.75;color:var(--muted);max-width:62ch}
+        .facts{display:flex;flex-direction:column;margin:0;border-top:1px solid var(--border)}
+        .facts>div{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--border)}
+        .facts dt{font-size:.78rem;color:var(--muted)}
+        .facts dd{margin:0;font-size:.82rem;font-weight:700;text-align:right}
+        .list{margin-top:3rem}
+        .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
+        .list-head h2{font-size:1.05rem;font-weight:800}
+        .list-head p{font-size:.8rem;color:var(--muted)}
+        ol{border-top:1px solid var(--border);list-style:none}
+        .row{display:grid;grid-template-columns:148px minmax(0,1fr) auto;gap:2rem;padding:1.75rem 0;border-bottom:1px solid var(--border)}
+        .period{display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
+        .period strong{font-size:1.02rem;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
+        .tag{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .5rem;border:1px solid var(--border);border-radius:3px;color:var(--muted);background:#f1f5f9}
+        .tag.live{color:#15803d;background:#f0fdf4;border-color:#bbf7d0}
+        .body h3{font-size:1rem;font-weight:700;margin-bottom:.35rem;letter-spacing:-.01em}
+        .desc{font-size:.87rem;line-height:1.65;color:var(--muted);max-width:60ch;margin-bottom:.9rem}
+        .meta{display:flex;flex-wrap:wrap;gap:.35rem 2rem}
+        .meta div{display:flex;gap:.4rem;font-size:.78rem}
+        .meta dt{color:var(--muted)}
+        .meta dt::after{content:":"}
+        .meta dd{margin:0;font-weight:600}
+        .actions{display:flex;flex-direction:column;gap:.5rem;justify-content:center}
+        .btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.55rem 1.1rem;font-size:.82rem;font-weight:700;border-radius:6px;text-decoration:none;white-space:nowrap;transition:background-color .18s,border-color .18s;color:#fff;background:var(--primary);border:1px solid var(--primary)}
+        .btn:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
+        .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
+        .btn.ghost:hover{background:#f8fafc;border-color:#cbd5e1}
+        .btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+        .note{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.8rem;line-height:1.7;color:var(--muted);max-width:78ch}
+        footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--muted)}
+        @media(max-width:900px){
+            .intro{grid-template-columns:1fr;gap:2rem}
+            .row{grid-template-columns:1fr;gap:1rem}
+            .period{flex-direction:row;align-items:center;gap:.75rem}
+            .actions{flex-direction:row}
+            .actions .btn{flex:1}
+        }
+        @media(max-width:480px){.wrap,.nav{padding-left:1rem;padding-right:1rem}main{padding-top:1.5rem}}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <a href="index.php" class="brand" style="text-decoration:none;color:inherit">
+                SMA Negeri 1 Sumber
+                <small>Arsip Dokumen Sekolah</small>
+            </a>
+            <nav>
+                <a href="index.php">Beranda</a>
+                <a href="guru.php">Profil Guru</a>
+                <a href="kegiatan.php">Kegiatan</a>
+                <a href="akreditasi.html" class="active">Akreditasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <div class="crumb">
+            <a href="index.php">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <span>Data Akreditasi</span>
+        </div>
+
+        <div class="intro">
+            <div>
+                <p class="eyebrow">Arsip Dokumen Resmi</p>
+                <h1>Data Akreditasi Sekolah</h1>
+                <p class="lede">
+                    Kumpulan sertifikat akreditasi SMA Negeri 1 Sumber yang diterbitkan oleh
+                    Badan Akreditasi Nasional Sekolah/Madrasah. Seluruh dokumen tersedia dalam
+                    bentuk PDF asli dan dapat diunduh untuk keperluan verifikasi maupun arsip.
+                </p>
+            </div>
+            <dl class="facts">
+                <div><dt>Jumlah dokumen</dt><dd>4 berkas PDF</dd></div>
+                <div><dt>Rentang periode</dt><dd>2007 &ndash; 2026</dd></div>
+                <div><dt>Status terkini</dt><dd>Terakreditasi A (Unggul)</dd></div>
+            </dl>
+        </div>
+
+        <section class="list">
+            <div class="list-head">
+                <h2>Daftar Dokumen</h2>
+                <p>Diurutkan dari periode terbaru.</p>
+            </div>
+
+            <ol>
+                <li class="row">
+                    <div class="period">
+                        <strong>2021 &mdash; 2026</strong>
+                        <span class="tag live">Berlaku</span>
+                    </div>
+                    <div class="body">
+                        <h3>Sertifikat Akreditasi 2021 &mdash; 2026</h3>
+                        <p class="desc">Sertifikat akreditasi terbaru yang masih berlaku hingga akhir tahun 2026.</p>
+                        <dl class="meta">
+                            <div><dt>Peringkat</dt><dd>A (Unggul)</dd></div>
+                            <div><dt>Nomor SK</dt><dd>1347/BAN-SM/SK/2021</dd></div>
+                            <div><dt>Ditetapkan</dt><dd>8 Desember 2021</dd></div>
+                            <div><dt>Berlaku s.d.</dt><dd>31 Desember 2026</dd></div>
+                            <div><dt>Berkas</dt><dd>PDF &middot; 1,1 MB</dd></div>
+                        </dl>
+                    </div>
+                    <div class="actions">
+                        <a class="btn" href="uploads/akreditasi/akreditasi-2021-2026.pdf" download>Unduh PDF</a>
+                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2021-2026.pdf" target="_blank" rel="noopener">Lihat</a>
+                    </div>
+                </li>
+
+                <li class="row">
+                    <div class="period">
+                        <strong>2016 &mdash; 2021</strong>
+                        <span class="tag">Arsip</span>
+                    </div>
+                    <div class="body">
+                        <h3>Sertifikat Akreditasi 2016 &mdash; 2021</h3>
+                        <p class="desc">Dokumen akreditasi periode sebelumnya, disimpan sebagai arsip sekolah.</p>
+                        <dl class="meta">
+                            <div><dt>Berlaku s.d.</dt><dd>2021</dd></div>
+                            <div><dt>Berkas</dt><dd>PDF &middot; 573 KB</dd></div>
+                        </dl>
+                    </div>
+                    <div class="actions">
+                        <a class="btn" href="uploads/akreditasi/akreditasi-2016-2021.pdf" download>Unduh PDF</a>
+                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2016-2021.pdf" target="_blank" rel="noopener">Lihat</a>
+                    </div>
+                </li>
+
+                <li class="row">
+                    <div class="period">
+                        <strong>2010 &mdash; 2016</strong>
+                        <span class="tag">Arsip</span>
+                    </div>
+                    <div class="body">
+                        <h3>Sertifikat Akreditasi 2010 &mdash; 2016</h3>
+                        <p class="desc">Dokumen akreditasi periode sebelumnya, disimpan sebagai arsip sekolah.</p>
+                        <dl class="meta">
+                            <div><dt>Berlaku s.d.</dt><dd>2016</dd></div>
+                            <div><dt>Berkas</dt><dd>PDF &middot; 544 KB</dd></div>
+                        </dl>
+                    </div>
+                    <div class="actions">
+                        <a class="btn" href="uploads/akreditasi/akreditasi-2010-2016.pdf" download>Unduh PDF</a>
+                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2010-2016.pdf" target="_blank" rel="noopener">Lihat</a>
+                    </div>
+                </li>
+
+                <li class="row">
+                    <div class="period">
+                        <strong>2007 &mdash; 2010</strong>
+                        <span class="tag">Arsip</span>
+                    </div>
+                    <div class="body">
+                        <h3>Sertifikat Akreditasi 2007 &mdash; 2010</h3>
+                        <p class="desc">Dokumen akreditasi tertua dalam arsip digital sekolah.</p>
+                        <dl class="meta">
+                            <div><dt>Berlaku s.d.</dt><dd>2010</dd></div>
+                            <div><dt>Berkas</dt><dd>PDF &middot; 454 KB</dd></div>
+                        </dl>
+                    </div>
+                    <div class="actions">
+                        <a class="btn" href="uploads/akreditasi/akreditasi-2007-2010.pdf" download>Unduh PDF</a>
+                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2007-2010.pdf" target="_blank" rel="noopener">Lihat</a>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <p class="note">
+            Dokumen bersumber dari Badan Akreditasi Nasional Sekolah/Madrasah. Apabila menemukan
+            perbedaan data, silakan hubungi bagian Tata Usaha sekolah untuk klarifikasi.
+        </p>
+    </main>
+
+    <footer>
+        &copy; SMA Negeri 1 Sumber &middot; Jl. Raya Sumber &ndash; Rembang KM. 2, Kabupaten Rembang, Jawa Tengah
+    </footer>
+</body>
+</html>
