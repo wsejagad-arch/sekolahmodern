@@ -8,6 +8,17 @@ $setting = $setRes ? $setRes->fetch_assoc() : [];
 // Daftar dokumen akreditasi
 $documents = [
     [
+        'file'        => 'akreditasi-2026-2031.pdf',
+        'periode'     => '2026 â€” 2031',
+        'tahun_awal'  => 2026,
+        'peringkat'   => null,
+        'nomor'       => null,
+        'ditetapkan'  => null,
+        'berlaku'     => '2031',
+        'status'      => 'Berlaku',
+        'catatan'     => 'Sertifikat akreditasi periode 2026 â€” 2031 sebagai dokumen akreditasi terbaru sekolah.',
+    ],
+    [
         'file'        => 'akreditasi-2021-2026.pdf',
         'periode'     => '2021 â€” 2026',
         'tahun_awal'  => 2021,
@@ -15,8 +26,8 @@ $documents = [
         'nomor'       => '1347/BAN-SM/SK/2021',
         'ditetapkan'  => '8 Desember 2021',
         'berlaku'     => '31 Desember 2026',
-        'status'      => 'Berlaku',
-        'catatan'     => 'Sertifikat akreditasi terbaru yang masih berlaku hingga akhir tahun 2026.',
+        'status'      => 'Arsip',
+        'catatan'     => 'Dokumen akreditasi periode sebelumnya, disimpan sebagai arsip sekolah.',
     ],
     [
         'file'        => 'akreditasi-2016-2021.pdf',
@@ -82,7 +93,7 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Akreditasi - <?= htmlspecialchars($siteName) ?></title>
-    <meta name="description" content="Arsip dokumen akreditasi <?= htmlspecialchars($siteName) ?> dari periode 2007 hingga 2026. Tersedia dalam format PDF dan dapat diunduh.">
+    <meta name="description" content="Arsip dokumen akreditasi <?= htmlspecialchars($siteName) ?> dari periode 2007 hingga 2031. Tersedia dalam format PDF dan dapat diunduh.">
     <?php if(!empty($setting['seo_keywords'])): ?>
     <meta name="keywords" content="<?= htmlspecialchars($setting['seo_keywords']) ?>">
     <?php endif; ?>
@@ -169,7 +180,7 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
                     </div>
                     <div>
                         <dt>Rentang periode</dt>
-                        <dd>2007 &ndash; 2026</dd>
+                        <dd>2007 &ndash; 2031</dd>
                     </div>
                     <div>
                         <dt>Status terkini</dt>
