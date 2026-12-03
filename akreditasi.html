@@ -1,207 +1,1226 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Akreditasi - SMA Negeri 1 Sumber</title>
-    <meta name="description" content="Arsip dokumen akreditasi SMA Negeri 1 Sumber periode 2007 hingga 2026. Tersedia dalam format PDF dan dapat diunduh.">
-    <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <style>
-        :root{--primary:#2563eb;--primary-hover:#1d4ed8;--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#64748b;--border:#e2e8f0}
-        *{box-sizing:border-box;margin:0;padding:0}
-        body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
-        .wrap{max-width:1080px;margin:0 auto;padding:0 2rem}
-        header{border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
-        .nav{max-width:1080px;margin:0 auto;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-        .brand{font-weight:800;font-size:1.1rem;letter-spacing:-.02em;color:var(--text)}
-        .brand small{display:block;font-size:.6rem;font-weight:400;color:#94a3b8;letter-spacing:0}
-        nav{display:flex;gap:.25rem;flex-wrap:wrap}
-        nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:.82rem;padding:.45rem .8rem;border-radius:6px}
-        nav a:hover{background:#f1f5f9;color:var(--primary)}
-        nav a.active{background:var(--primary);color:#fff}
-        main{padding:2.5rem 0 5rem}
-        .crumb{display:flex;gap:.5rem;font-size:.8rem;color:var(--muted);margin-bottom:2.5rem}
-        .crumb a{color:var(--muted);text-decoration:none}
-        .crumb a:hover{color:var(--primary)}
-        .intro{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:3rem;align-items:start;padding-bottom:2.5rem;border-bottom:1px solid var(--border)}
-        .eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:.9rem}
-        h1{font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.15;letter-spacing:-.02em;font-weight:800;margin-bottom:1rem}
-        .lede{font-size:.98rem;line-height:1.75;color:var(--muted);max-width:62ch}
-        .facts{display:flex;flex-direction:column;margin:0;border-top:1px solid var(--border)}
-        .facts>div{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--border)}
-        .facts dt{font-size:.78rem;color:var(--muted)}
-        .facts dd{margin:0;font-size:.82rem;font-weight:700;text-align:right}
-        .list{margin-top:3rem}
-        .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
-        .list-head h2{font-size:1.05rem;font-weight:800}
-        .list-head p{font-size:.8rem;color:var(--muted)}
-        ol{border-top:1px solid var(--border);list-style:none}
-        .row{display:grid;grid-template-columns:148px minmax(0,1fr) auto;gap:2rem;padding:1.75rem 0;border-bottom:1px solid var(--border)}
-        .period{display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
-        .period strong{font-size:1.02rem;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
-        .tag{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .5rem;border:1px solid var(--border);border-radius:3px;color:var(--muted);background:#f1f5f9}
-        .tag.live{color:#15803d;background:#f0fdf4;border-color:#bbf7d0}
-        .body h3{font-size:1rem;font-weight:700;margin-bottom:.35rem;letter-spacing:-.01em}
-        .desc{font-size:.87rem;line-height:1.65;color:var(--muted);max-width:60ch;margin-bottom:.9rem}
-        .meta{display:flex;flex-wrap:wrap;gap:.35rem 2rem}
-        .meta div{display:flex;gap:.4rem;font-size:.78rem}
-        .meta dt{color:var(--muted)}
-        .meta dt::after{content:":"}
-        .meta dd{margin:0;font-weight:600}
-        .actions{display:flex;flex-direction:column;gap:.5rem;justify-content:center}
-        .btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.55rem 1.1rem;font-size:.82rem;font-weight:700;border-radius:6px;text-decoration:none;white-space:nowrap;transition:background-color .18s,border-color .18s;color:#fff;background:var(--primary);border:1px solid var(--primary)}
-        .btn:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
-        .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
-        .btn.ghost:hover{background:#f8fafc;border-color:#cbd5e1}
-        .btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
-        .note{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.8rem;line-height:1.7;color:var(--muted);max-width:78ch}
-        footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--muted)}
-        @media(max-width:900px){
-            .intro{grid-template-columns:1fr;gap:2rem}
-            .row{grid-template-columns:1fr;gap:1rem}
-            .period{flex-direction:row;align-items:center;gap:.75rem}
-            .actions{flex-direction:row}
-            .actions .btn{flex:1}
-        }
-        @media(max-width:480px){.wrap,.nav{padding-left:1rem;padding-right:1rem}main{padding-top:1.5rem}}
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Akreditasi - SMAN1S Rembang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --text-soft: #94a3b8;
+      --border-light: #e2e8f0;
+      --border-soft: #f1f5f9;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-dark: #1e40af;
+      --primary-soft: #eff6ff;
+      --primary-soft-hover: #dbeafe;
+      --emerald: #059669;
+      --emerald-hover: #047857;
+      --emerald-soft: #ecfdf5;
+      --emerald-badge: #d1fae5;
+      --emerald-text: #065f46;
+      --emerald-border: #a7f3d0;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --radius-pill: 9999px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-modal: 0 24px 48px -12px rgba(15, 23, 42, 0.28);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a,
+    button {
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .container-wide {
+      max-width: 1152px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .container-main {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 40px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container-wide,
+      .container-main {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+    }
+
+    /* Navbar */
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .navbar {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background-color: #1d4ed8;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .brand-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.25;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      transition: color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--primary);
+    }
+
+    .nav-link-active {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .phone-btn {
+      background-color: var(--emerald);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 640px) {
+      .phone-btn {
+        font-size: 14px;
+      }
+    }
+
+    .phone-btn:hover {
+      background-color: var(--emerald-hover);
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--primary);
+    }
+
+    .breadcrumb-current {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    /* Hero & Status Card */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+      margin-bottom: 48px;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+      }
+
+      .hero-main {
+        grid-column: span 7 / span 7;
+      }
+
+      .status-card {
+        grid-column: span 5 / span 5;
+      }
+    }
+
+    .eyebrow-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background-color: var(--primary-soft);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 12px;
+    }
+
+    .page-title {
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .page-title {
+        font-size: 36px;
+      }
+    }
+
+    .page-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    @media (min-width: 640px) {
+      .page-desc {
+        font-size: 16px;
+      }
+    }
+
+    .status-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .status-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald-text);
+      background-color: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background-color: #10b981;
+    }
+
+    .status-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .metric-caption {
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .metric-value {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    .section-block {
+      margin-bottom: 40px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .section-note {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Featured Active Certificate Card */
+    .featured-card {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--bg-surface);
+      border: 2px solid rgba(37, 99, 235, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .featured-card {
+        padding: 28px;
+      }
+    }
+
+    .featured-accent-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background-color: var(--primary);
+    }
+
+    .featured-layout {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .featured-layout {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .featured-content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .featured-meta-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .badge-active {
+      background-color: var(--emerald-badge);
+      color: var(--emerald-text);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 6px;
+    }
+
+    .period-highlight {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-hover);
+    }
+
+    .featured-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .featured-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .meta-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .meta-box {
+      background-color: var(--bg-page);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .meta-value-bold {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .meta-value {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .featured-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .featured-actions {
+        flex-direction: row;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .featured-actions {
+        flex-direction: column;
+      }
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: none;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--text-body);
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-page);
+    }
+
+    /* Archive List */
+    .archive-list {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .archive-item {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: background-color 0.15s ease;
+    }
+
+    .archive-item + .archive-item {
+      border-top: 1px solid var(--border-soft);
+    }
+
+    @media (min-width: 640px) {
+      .archive-item {
+        padding: 20px 24px;
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .archive-item:hover {
+      background-color: rgba(248, 250, 252, 0.75);
+    }
+
+    .archive-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .badge-archive {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background-color: var(--bg-subtle);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .archive-period {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .archive-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .archive-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .archive-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-sm-outline {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-body);
+      background-color: var(--bg-surface);
+      border: 1px solid #cbd5e1;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-sm-outline:hover {
+      background-color: var(--bg-page);
+    }
+
+    .btn-sm-soft {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background-color: var(--primary-soft);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-sm-soft:hover {
+      background-color: var(--primary-soft-hover);
+    }
+
+    /* Info Box */
+    .info-box {
+      margin-top: 32px;
+      background-color: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .info-box {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .info-link {
+      font-weight: 600;
+      color: var(--primary-dark);
+      flex-shrink: 0;
+    }
+
+    .info-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-light);
+      margin-top: 48px;
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .site-footer a:hover {
+      color: var(--text-muted);
+    }
+
+    /* PDF Preview Modal */
+    .pdf-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background-color: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(3px);
+    }
+
+    .pdf-modal.is-open {
+      display: flex;
+    }
+
+    .pdf-modal-dialog {
+      width: 100%;
+      max-width: 960px;
+      height: 88vh;
+      max-height: 820px;
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-modal);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: modalFadeIn 0.16s ease-out;
+    }
+
+    @keyframes modalFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .pdf-modal-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--bg-surface);
+    }
+
+    .pdf-modal-heading {
+      min-width: 0;
+    }
+
+    .pdf-modal-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pdf-modal-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pdf-modal-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .pdf-modal-btn {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cbd5e1;
+      background-color: var(--bg-surface);
+      color: var(--text-body);
+      transition: background-color 0.15s ease;
+    }
+
+    .pdf-modal-btn:hover {
+      background-color: var(--bg-page);
+    }
+
+    .pdf-modal-btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .pdf-modal-btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .pdf-modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .pdf-modal-close:hover {
+      background-color: #fee2e2;
+      border-color: #fecaca;
+      color: #991b1b;
+    }
+
+    .pdf-modal-body {
+      position: relative;
+      flex: 1;
+      background-color: #334155;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background-color: #ffffff;
+    }
+
+    .pdf-modal-footer {
+      padding: 10px 20px;
+      border-top: 1px solid var(--border-light);
+      background-color: var(--bg-page);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .pdf-modal-footer a {
+      font-weight: 600;
+      color: var(--primary-dark);
+    }
+
+    .pdf-modal-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 639px) {
+      .pdf-modal-dialog {
+        height: 92vh;
+      }
+
+      .pdf-modal-btn-tab {
+        display: none;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <div class="nav">
-            <a href="index.php" class="brand" style="text-decoration:none;color:inherit">
-                SMA Negeri 1 Sumber
-                <small>Arsip Dokumen Sekolah</small>
-            </a>
-            <nav>
-                <a href="index.php">Beranda</a>
-                <a href="guru.php">Profil Guru</a>
-                <a href="kegiatan.php">Kegiatan</a>
-                <a href="akreditasi.html" class="active">Akreditasi</a>
-            </nav>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container-wide navbar">
+      <div class="brand">
+        <div class="brand-mark">S1</div>
+        <div>
+          <div class="brand-title">SMAN1S</div>
+          <div class="brand-subtitle">Web Resmi SMAN1S Rembang</div>
         </div>
-    </header>
+      </div>
 
-    <main class="wrap">
-        <div class="crumb">
-            <a href="index.php">Beranda</a>
-            <span aria-hidden="true">/</span>
-            <span>Data Akreditasi</span>
-        </div>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.php" class="nav-link">Beranda</a>
+        <a href="guru.php" class="nav-link">Profil Guru</a>
+        <a href="kegiatan.php" class="nav-link">Kegiatan</a>
+        <a href="akreditasi.html" class="nav-link-active">Akreditasi</a>
+      </nav>
 
-        <div class="intro">
-            <div>
-                <p class="eyebrow">Arsip Dokumen Resmi</p>
-                <h1>Data Akreditasi Sekolah</h1>
-                <p class="lede">
-                    Kumpulan sertifikat akreditasi SMA Negeri 1 Sumber yang diterbitkan oleh
-                    Badan Akreditasi Nasional Sekolah/Madrasah. Seluruh dokumen tersedia dalam
-                    bentuk PDF asli dan dapat diunduh untuk keperluan verifikasi maupun arsip.
-                </p>
-            </div>
-            <dl class="facts">
-                <div><dt>Jumlah dokumen</dt><dd>4 berkas PDF</dd></div>
-                <div><dt>Rentang periode</dt><dd>2007 &ndash; 2026</dd></div>
-                <div><dt>Status terkini</dt><dd>Terakreditasi A (Unggul)</dd></div>
-            </dl>
-        </div>
+      <a href="tel:08112704465" class="phone-btn">
+        <span>08112704465</span>
+      </a>
+    </div>
+  </header>
 
-        <section class="list">
-            <div class="list-head">
-                <h2>Daftar Dokumen</h2>
-                <p>Diurutkan dari periode terbaru.</p>
-            </div>
+  <!-- Main Content -->
+  <main class="container-main">
 
-            <ol>
-                <li class="row">
-                    <div class="period">
-                        <strong>2021 &mdash; 2026</strong>
-                        <span class="tag live">Berlaku</span>
-                    </div>
-                    <div class="body">
-                        <h3>Sertifikat Akreditasi 2021 &mdash; 2026</h3>
-                        <p class="desc">Sertifikat akreditasi terbaru yang masih berlaku hingga akhir tahun 2026.</p>
-                        <dl class="meta">
-                            <div><dt>Peringkat</dt><dd>A (Unggul)</dd></div>
-                            <div><dt>Nomor SK</dt><dd>1347/BAN-SM/SK/2021</dd></div>
-                            <div><dt>Ditetapkan</dt><dd>8 Desember 2021</dd></div>
-                            <div><dt>Berlaku s.d.</dt><dd>31 Desember 2026</dd></div>
-                            <div><dt>Berkas</dt><dd>PDF &middot; 1,1 MB</dd></div>
-                        </dl>
-                    </div>
-                    <div class="actions">
-                        <a class="btn" href="uploads/akreditasi/akreditasi-2021-2026.pdf" download>Unduh PDF</a>
-                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2021-2026.pdf" target="_blank" rel="noopener">Lihat</a>
-                    </div>
-                </li>
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.php">Beranda</a>
+      <span>/</span>
+      <span class="breadcrumb-current">Data Akreditasi</span>
+    </nav>
 
-                <li class="row">
-                    <div class="period">
-                        <strong>2016 &mdash; 2021</strong>
-                        <span class="tag">Arsip</span>
-                    </div>
-                    <div class="body">
-                        <h3>Sertifikat Akreditasi 2016 &mdash; 2021</h3>
-                        <p class="desc">Dokumen akreditasi periode sebelumnya, disimpan sebagai arsip sekolah.</p>
-                        <dl class="meta">
-                            <div><dt>Berlaku s.d.</dt><dd>2021</dd></div>
-                            <div><dt>Berkas</dt><dd>PDF &middot; 573 KB</dd></div>
-                        </dl>
-                    </div>
-                    <div class="actions">
-                        <a class="btn" href="uploads/akreditasi/akreditasi-2016-2021.pdf" download>Unduh PDF</a>
-                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2016-2021.pdf" target="_blank" rel="noopener">Lihat</a>
-                    </div>
-                </li>
-
-                <li class="row">
-                    <div class="period">
-                        <strong>2010 &mdash; 2016</strong>
-                        <span class="tag">Arsip</span>
-                    </div>
-                    <div class="body">
-                        <h3>Sertifikat Akreditasi 2010 &mdash; 2016</h3>
-                        <p class="desc">Dokumen akreditasi periode sebelumnya, disimpan sebagai arsip sekolah.</p>
-                        <dl class="meta">
-                            <div><dt>Berlaku s.d.</dt><dd>2016</dd></div>
-                            <div><dt>Berkas</dt><dd>PDF &middot; 544 KB</dd></div>
-                        </dl>
-                    </div>
-                    <div class="actions">
-                        <a class="btn" href="uploads/akreditasi/akreditasi-2010-2016.pdf" download>Unduh PDF</a>
-                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2010-2016.pdf" target="_blank" rel="noopener">Lihat</a>
-                    </div>
-                </li>
-
-                <li class="row">
-                    <div class="period">
-                        <strong>2007 &mdash; 2010</strong>
-                        <span class="tag">Arsip</span>
-                    </div>
-                    <div class="body">
-                        <h3>Sertifikat Akreditasi 2007 &mdash; 2010</h3>
-                        <p class="desc">Dokumen akreditasi tertua dalam arsip digital sekolah.</p>
-                        <dl class="meta">
-                            <div><dt>Berlaku s.d.</dt><dd>2010</dd></div>
-                            <div><dt>Berkas</dt><dd>PDF &middot; 454 KB</dd></div>
-                        </dl>
-                    </div>
-                    <div class="actions">
-                        <a class="btn" href="uploads/akreditasi/akreditasi-2007-2010.pdf" download>Unduh PDF</a>
-                        <a class="btn ghost" href="uploads/akreditasi/akreditasi-2007-2010.pdf" target="_blank" rel="noopener">Lihat</a>
-                    </div>
-                </li>
-            </ol>
-        </section>
-
-        <p class="note">
-            Dokumen bersumber dari Badan Akreditasi Nasional Sekolah/Madrasah. Apabila menemukan
-            perbedaan data, silakan hubungi bagian Tata Usaha sekolah untuk klarifikasi.
+    <!-- Hero & Status Highlight -->
+    <div class="hero-grid">
+      <div class="hero-main">
+        <span class="eyebrow-badge">Arsip Dokumen Resmi</span>
+        <h1 class="page-title">Data Akreditasi Sekolah</h1>
+        <p class="page-desc">
+          Kumpulan sertifikat akreditasi SMAN1S yang diterbitkan oleh Badan Akreditasi Nasional Sekolah/Madrasah (BAN-SM). Seluruh dokumen tersedia dalam format PDF asli untuk keperluan verifikasi maupun arsip.
         </p>
-    </main>
+      </div>
 
-    <footer>
-        &copy; SMA Negeri 1 Sumber &middot; Jl. Raya Sumber &ndash; Rembang KM. 2, Kabupaten Rembang, Jawa Tengah
-    </footer>
+      <!-- Status Card -->
+      <div class="status-card">
+        <div class="status-header">
+          <span class="status-label">Status Terkini</span>
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            Terakreditasi A (Unggul)
+          </span>
+        </div>
+        <div class="status-metrics">
+          <div>
+            <p class="metric-caption">Rentang Periode</p>
+            <p class="metric-value">2007 – 2026</p>
+          </div>
+          <div>
+            <p class="metric-caption">Total Arsip</p>
+            <p class="metric-value">4 Berkas PDF</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section: Sertifikat Aktif -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Sertifikat Berlaku Saat Ini</h2>
+      </div>
+
+      <div class="featured-card">
+        <div class="featured-accent-bar"></div>
+
+        <div class="featured-layout">
+          <div class="featured-content">
+            <div class="featured-meta-top">
+              <span class="badge-active">BERLAKU</span>
+              <span class="period-highlight">Periode 2021 — 2026</span>
+            </div>
+
+            <h3 class="featured-title">Sertifikat Akreditasi 2021 — 2026</h3>
+            <p class="featured-desc">Sertifikat akreditasi terbaru yang masih berlaku hingga akhir tahun 2026.</p>
+
+            <!-- Metadata Grid -->
+            <div class="meta-grid">
+              <div class="meta-box">
+                <span class="meta-label">Peringkat</span>
+                <span class="meta-value-bold">A (Unggul)</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Nomor SK</span>
+                <span class="meta-value">1347/BAN-SM/SK/2021</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Ditetapkan</span>
+                <span class="meta-value">8 Desember 2021</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Berlaku s.d.</span>
+                <span class="meta-value">31 Desember 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="featured-actions">
+            <a href="uploads/akreditasi/akreditasi-2021-2026.pdf" download class="btn-primary">Unduh PDF (1,1 MB)</a>
+            <button
+              type="button"
+              class="btn-secondary js-open-pdf"
+              data-pdf-url="uploads/akreditasi/akreditasi-2021-2026.pdf"
+              data-pdf-title="Sertifikat Akreditasi 2021 — 2026"
+              data-pdf-meta="SK 1347/BAN-SM/SK/2021 • Peringkat A (Unggul) • 1,1 MB"
+            >
+              Pratinjau Dokumen
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Riwayat Arsip -->
+    <section>
+      <div class="section-header">
+        <h2 class="section-title">Arsip Periode Sebelumnya</h2>
+        <span class="section-note">Diurutkan dari terbaru</span>
+      </div>
+
+      <div class="archive-list">
+
+        <!-- Item 2016-2021 -->
+        <div class="archive-item">
+          <div>
+            <div class="archive-top">
+              <span class="badge-archive">ARSIP</span>
+              <span class="archive-period">2016 — 2021</span>
+            </div>
+            <h3 class="archive-title">Sertifikat Akreditasi 2016 — 2021</h3>
+            <p class="archive-meta">Berlaku s.d. 2021 • Berkas PDF (573 KB)</p>
+          </div>
+          <div class="archive-actions">
+            <button
+              type="button"
+              class="btn-sm-outline js-open-pdf"
+              data-pdf-url="uploads/akreditasi/akreditasi-2016-2021.pdf"
+              data-pdf-title="Sertifikat Akreditasi 2016 — 2021"
+              data-pdf-meta="Arsip Periode 2016 — 2021 • Berkas PDF (573 KB)"
+            >
+              Lihat
+            </button>
+            <a href="uploads/akreditasi/akreditasi-2016-2021.pdf" download class="btn-sm-soft">Unduh PDF</a>
+          </div>
+        </div>
+
+        <!-- Item 2010-2016 -->
+        <div class="archive-item">
+          <div>
+            <div class="archive-top">
+              <span class="badge-archive">ARSIP</span>
+              <span class="archive-period">2010 — 2016</span>
+            </div>
+            <h3 class="archive-title">Sertifikat Akreditasi 2010 — 2016</h3>
+            <p class="archive-meta">Berlaku s.d. 2016 • Berkas PDF (544 KB)</p>
+          </div>
+          <div class="archive-actions">
+            <button
+              type="button"
+              class="btn-sm-outline js-open-pdf"
+              data-pdf-url="uploads/akreditasi/akreditasi-2010-2016.pdf"
+              data-pdf-title="Sertifikat Akreditasi 2010 — 2016"
+              data-pdf-meta="Arsip Periode 2010 — 2016 • Berkas PDF (544 KB)"
+            >
+              Lihat
+            </button>
+            <a href="uploads/akreditasi/akreditasi-2010-2016.pdf" download class="btn-sm-soft">Unduh PDF</a>
+          </div>
+        </div>
+
+        <!-- Item 2007-2010 -->
+        <div class="archive-item">
+          <div>
+            <div class="archive-top">
+              <span class="badge-archive">ARSIP</span>
+              <span class="archive-period">2007 — 2010</span>
+            </div>
+            <h3 class="archive-title">Sertifikat Akreditasi 2007 — 2010</h3>
+            <p class="archive-meta">Berlaku s.d. 2010 • Berkas PDF (454 KB)</p>
+          </div>
+          <div class="archive-actions">
+            <button
+              type="button"
+              class="btn-sm-outline js-open-pdf"
+              data-pdf-url="uploads/akreditasi/akreditasi-2007-2010.pdf"
+              data-pdf-title="Sertifikat Akreditasi 2007 — 2010"
+              data-pdf-meta="Arsip Periode 2007 — 2010 • Berkas PDF (454 KB)"
+            >
+              Lihat
+            </button>
+            <a href="uploads/akreditasi/akreditasi-2007-2010.pdf" download class="btn-sm-soft">Unduh PDF</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Info Box -->
+    <div class="info-box">
+      <p>Dokumen bersumber dari Badan Akreditasi Nasional Sekolah/Madrasah. Jika ditemukan perbedaan data, hubungi bagian Tata Usaha sekolah.</p>
+      <a href="tel:08112704465" class="info-link">Hubungi TU &rarr;</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 Tim IT SMAN1S &bull; <a href="privacy.php">Privacy Policy</a>
+  </footer>
+
+  <!-- Modal Popup Pratinjau PDF -->
+  <div
+    id="pdfPreviewModal"
+    class="pdf-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="pdfModalTitle"
+    aria-hidden="true"
+  >
+    <div class="pdf-modal-dialog">
+      <div class="pdf-modal-header">
+        <div class="pdf-modal-heading">
+          <h2 id="pdfModalTitle" class="pdf-modal-title">Pratinjau Dokumen PDF</h2>
+          <p id="pdfModalMeta" class="pdf-modal-meta">Memuat informasi berkas...</p>
+        </div>
+        <div class="pdf-modal-toolbar">
+          <a
+            id="pdfModalNewTab"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pdf-modal-btn pdf-modal-btn-tab"
+          >
+            Tab Baru
+          </a>
+          <a
+            id="pdfModalDownload"
+            href="#"
+            download
+            class="pdf-modal-btn pdf-modal-btn-primary"
+          >
+            Unduh PDF
+          </a>
+          <button
+            type="button"
+            id="pdfModalClose"
+            class="pdf-modal-close"
+            aria-label="Tutup pratinjau PDF"
+            title="Tutup (Esc)"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <div class="pdf-modal-body">
+        <iframe
+          id="pdfPreviewFrame"
+          class="pdf-frame"
+          src=""
+          title="Pratinjau Sertifikat Akreditasi PDF"
+        ></iframe>
+      </div>
+
+      <div class="pdf-modal-footer">
+        <span>Jika PDF tidak tampil pada peramban tertentu, gunakan tombol unduh atau buka di tab baru.</span>
+        <a id="pdfModalFallbackLink" href="#" target="_blank" rel="noopener noreferrer">Buka berkas langsung &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('pdfPreviewModal');
+      const frame = document.getElementById('pdfPreviewFrame');
+      const titleEl = document.getElementById('pdfModalTitle');
+      const metaEl = document.getElementById('pdfModalMeta');
+      const downloadLink = document.getElementById('pdfModalDownload');
+      const newTabLink = document.getElementById('pdfModalNewTab');
+      const fallbackLink = document.getElementById('pdfModalFallbackLink');
+      const closeBtn = document.getElementById('pdfModalClose');
+      const triggers = document.querySelectorAll('.js-open-pdf');
+
+      let lastFocusedElement = null;
+
+      function openPdfModal(options) {
+        const { url, title, meta } = options;
+        if (!url) return;
+
+        lastFocusedElement = document.activeElement;
+
+        titleEl.textContent = title || 'Pratinjau Dokumen PDF';
+        metaEl.textContent = meta || 'Dokumen Resmi BAN-SM';
+
+        downloadLink.href = url;
+        newTabLink.href = url;
+        fallbackLink.href = url;
+
+        // Tambahkan parameter toolbar standar viewer PDF bawaan browser
+        frame.src = url.includes('#') ? url : `${url}#view=FitH`;
+
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+
+        closeBtn.focus();
+      }
+
+      function closePdfModal() {
+        if (!modal.classList.contains('is-open')) return;
+
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+
+        // Kosongkan src agar proses render/unduh di latar belakang berhenti saat modal ditutup
+        frame.src = '';
+
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+          lastFocusedElement.focus();
+          lastFocusedElement = null;
+        }
+      }
+
+      triggers.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openPdfModal({
+            url: btn.getAttribute('data-pdf-url'),
+            title: btn.getAttribute('data-pdf-title'),
+            meta: btn.getAttribute('data-pdf-meta')
+          });
+        });
+      });
+
+      closeBtn.addEventListener('click', closePdfModal);
+
+      // Tutup saat klik area gelap di luar dialog modal
+      modal.addEventListener('click', (event) => {
+        if (event.target === modal) {
+          closePdfModal();
+        }
+      });
+
+      // Tutup saat menekan tombol Escape
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+          closePdfModal();
+        }
+      });
+    })();
+  </script>
+
 </body>
 </html>
