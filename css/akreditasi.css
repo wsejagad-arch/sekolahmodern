@@ -123,7 +123,7 @@
     color: var(--text-muted);
 }
 
-/* --- Rows --- */
+/* --- Tabel dokumen (flat, garis tipis, tanpa kartu/bayangan) --- */
 .akre-rows {
     list-style: none;
     margin: 0;
@@ -135,7 +135,7 @@
     display: grid;
     grid-template-columns: 118px minmax(0, 1fr) auto;
     gap: 1.5rem;
-    padding: 1.15rem 0;
+    padding: 1rem 0;
     border-bottom: 1px solid var(--border);
     align-items: start;
 }
@@ -305,121 +305,180 @@
 
 /* --- Responsif --- */
 @media (max-width: 900px) {
-    .akre-intro {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-        padding-bottom: 1.5rem;
+    .akre-page {
+        padding-top: 1.25rem;
     }
 
+    .akre-intro {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding-bottom: 1.25rem;
+    }
+
+    .akre-intro h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .akre-lede {
+        font-size: 0.86rem;
+        line-height: 1.6;
+    }
+
+    /* Tabel fakta: flat, garis pemisah saja */
     .akre-facts {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.75rem;
-        border-top: 0;
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+        border-top: 1px solid var(--border);
     }
 
     .akre-facts > div {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.15rem;
-        padding: 0.6rem 0.75rem;
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        background: var(--card-bg);
+        display: table-row;
+    }
+
+    .akre-facts dt,
+    .akre-facts dd {
+        display: table-cell;
+        padding: 0.42rem 0;
+        border-bottom: 1px solid var(--border);
+        vertical-align: baseline;
+    }
+
+    .akre-facts dt {
+        font-size: 0.75rem;
+        width: 45%;
     }
 
     .akre-facts dd {
-        text-align: left;
-        font-size: 0.82rem;
+        font-size: 0.78rem;
+        text-align: right;
+    }
+
+    /* Baris dokumen menjadi tabel flat */
+    .akre-list {
+        margin-top: 1.5rem;
     }
 
     .akre-row {
-        grid-template-columns: 1fr;
-        gap: 0.75rem;
-        padding: 1.15rem 0;
+        display: block;
+        padding: 0.85rem 0;
+        gap: 0;
     }
 
     .akre-row-period {
         flex-direction: row;
         align-items: center;
-        gap: 0.5rem;
+        gap: 0.4rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .akre-period {
+        font-size: 0.9rem;
+    }
+
+    .akre-tag {
+        font-size: 0.56rem;
+        padding: 0.1rem 0.35rem;
+        letter-spacing: 0.06em;
+    }
+
+    .akre-row-body h3 {
+        font-size: 0.88rem;
+        margin-bottom: 0.15rem;
     }
 
     .akre-desc {
-        margin-bottom: 0.5rem;
+        font-size: 0.78rem;
+        line-height: 1.5;
+        margin-bottom: 0.4rem;
+    }
+
+    /* Meta jadi tabel dua kolom bergaris tipis */
+    .akre-meta {
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+        gap: 0;
+    }
+
+    .akre-meta > div {
+        display: table-row;
+        font-size: 0.74rem;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: none;
+    }
+
+    .akre-meta dt,
+    .akre-meta dd {
+        display: table-cell;
+        padding: 0.3rem 0;
+        border-top: 1px solid #eef2f7;
+    }
+
+    .akre-meta dt {
+        font-size: 0.72rem;
+        width: 42%;
+    }
+
+    .akre-meta dd {
+        text-align: right;
+        font-size: 0.74rem;
     }
 
     .akre-row-actions {
-        flex-direction: row;
+        margin-top: 0.6rem;
+        gap: 0.35rem;
     }
 
     .akre-row-actions .akre-btn {
-        flex: 1;
+        padding: 0.42rem 0.6rem;
+        font-size: 0.74rem;
+    }
+
+    .akre-note {
+        margin-top: 1.5rem;
+        padding-top: 1rem;
+        font-size: 0.74rem;
+        line-height: 1.6;
     }
 }
 
 @media (max-width: 480px) {
     .akre-wrap {
-        padding: 0 1rem;
+        padding: 0 0.9rem;
     }
 
     .akre-page {
-        padding-top: 1.25rem;
+        padding-top: 1rem;
+        padding-bottom: 2.5rem;
     }
 
     .akre-crumb {
-        margin-bottom: 1.25rem;
+        margin-bottom: 1rem;
+        font-size: 0.72rem;
+    }
+
+    .akre-eyebrow {
+        font-size: 0.64rem;
+        margin-bottom: 0.4rem;
     }
 
     .akre-intro h1 {
-        font-size: 1.55rem;
+        font-size: 1.32rem;
     }
 
-    .akre-lede {
-        font-size: 0.88rem;
+    .akre-list-head h2 {
+        font-size: 0.95rem;
     }
 
-    .akre-facts {
-        grid-template-columns: 1fr;
-        gap: 0.4rem;
+    .akre-list-head p {
+        font-size: 0.72rem;
     }
 
-    .akre-facts > div {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        padding: 0.45rem 0.65rem;
-    }
-
-    .akre-facts dd {
-        text-align: right;
-    }
-
-    .akre-list-head {
-        gap: 0.25rem;
-    }
-
-    .akre-row-body h3 {
-        font-size: 0.9rem;
-    }
-
-    .akre-meta {
-        gap: 0.3rem;
-    }
-
-    .akre-meta > div {
-        font-size: 0.7rem;
-        padding: 0.15rem 0.45rem;
-    }
-
-    .akre-btn {
-        padding: 0.55rem 0.75rem;
-        font-size: 0.76rem;
-    }
-
-    .akre-note {
-        margin-top: 1.75rem;
-        padding-top: 1.15rem;
-        font-size: 0.76rem;
+    .akre-facts dt {
+        width: 50%;
     }
 }

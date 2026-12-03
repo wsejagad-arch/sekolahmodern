@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 require_once 'config/database.php';
 $result = $conn->query("SELECT * FROM posts ORDER BY created_at DESC LIMIT 5");
 
@@ -19,7 +19,8 @@ $setting = $setRes->fetch_assoc();
     <meta name="description" content="<?= htmlspecialchars($setting['seo_description']) ?>">
     <?php endif; ?>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=1.1">
+    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="css/footer-fix.css?v=1.0">
 </head>
 <body>
     <header>

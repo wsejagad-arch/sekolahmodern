@@ -36,6 +36,7 @@ if (!empty($query)) {
     <title>Hasil Pencarian: "<?= htmlspecialchars($query) ?>" - <?= htmlspecialchars($setting['site_name']) ?></title>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
     <link rel="stylesheet" href="css/style.css?v=<?= time() ?>">
+<link rel="stylesheet" href="css/footer-fix.css?v=1.0">
 </head>
 <body>
     <header>

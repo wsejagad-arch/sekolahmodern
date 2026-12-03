@@ -1,0 +1,46 @@
+﻿/* Override global: img tanpa max-width akan tampil seukuran asli (logo 514px) */
+img { max-width: 100%; height: auto; }
+
+.site-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.site-footer-logo {
+    display: block;
+    height: 44px;
+    width: 44px;
+    max-width: 44px;
+    max-height: 44px;
+    flex: 0 0 44px;
+    object-fit: contain;
+}
+
+.site-footer-brand > div {
+    min-width: 0;
+}
+
+.site-footer-name {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .site-footer-brand {
+        gap: 0.625rem;
+    }
+
+    .site-footer-logo {
+        height: 36px;
+        width: 36px;
+        max-width: 36px;
+        max-height: 36px;
+        flex: 0 0 36px;
+    }
+
+    .site-footer-name {
+        font-size: 0.95rem;
+    }
+}

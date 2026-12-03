@@ -98,8 +98,9 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
     <meta name="keywords" content="<?= htmlspecialchars($setting['seo_keywords']) ?>">
     <?php endif; ?>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=1.1">
-    <link rel="stylesheet" href="css/akreditasi.css?v=1.1">
+    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="css/footer-fix.css?v=1.0">
+    <link rel="stylesheet" href="css/akreditasi.css?v=1.2">
 </head>
 <body>
     <header>
@@ -173,15 +174,15 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
                 </div>
 
                 <dl class="akre-facts">
-                    <div>
+                    <div class="akre-fact">
                         <dt>Jumlah dokumen</dt>
                         <dd><?= $totalDocs ?> berkas PDF</dd>
                     </div>
-                    <div>
+                    <div class="akre-fact">
                         <dt>Rentang periode</dt>
                         <dd>2007 &ndash; 2031</dd>
                     </div>
-                    <div>
+                    <div class="akre-fact">
                         <dt>Status terkini</dt>
                         <dd>Terakreditasi A (Unggul)</dd>
                     </div>
@@ -212,7 +213,6 @@ $siteName = $setting['site_name'] ?? 'SMA Negeri 1 Sumber';
 
                                 <div class="akre-row-body">
                                     <h3>Sertifikat Akreditasi <?= htmlspecialchars($doc['periode']) ?></h3>
-                                    <p class="akre-desc"><?= htmlspecialchars($doc['catatan']) ?></p>
 
                                     <dl class="akre-meta">
                                         <?php if ($doc['peringkat']): ?>

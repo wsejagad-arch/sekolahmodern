@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 require_once 'config/database.php';
 $result = $conn->query("SELECT g.*, m.nama_mapel 
                          FROM tbl_guru g 
@@ -40,7 +40,8 @@ while($row = $result->fetch_assoc()) {
     <meta name="description" content="<?= htmlspecialchars($setting['seo_description']) ?>">
     <?php endif; ?>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=1.1">
+    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="css/footer-fix.css?v=1.0">
 </head>
 <body>
     <header>
