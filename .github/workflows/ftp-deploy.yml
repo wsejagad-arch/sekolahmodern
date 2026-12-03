@@ -19,6 +19,8 @@ jobs:
         run: cp htaccess/.htaccess-root .htaccess
 
       - name: Deploy via FTP
+        id: ftp
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.sman1sumber.sch.id
@@ -77,3 +79,9 @@ jobs:
             **/vendor/**/*.md
             **/vendor/**/*.json
             phpqrcode/cache/**
+
+      - name: Report FTP authentication state
+        if: steps.ftp.outcome == 'failure'
+        run: |
+          echo "::warning::FTP deploy failed. Verify that repository secret FTP_PASSWORD still matches the cPanel FTP account (smasumb1@ftp.sman1sumber.sch.id)."
+          exit 1
