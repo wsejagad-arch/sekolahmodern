@@ -31,7 +31,7 @@ $setting = $setRes->fetch_assoc();
     <meta name="description" content="<?= htmlspecialchars($setting['seo_description']) ?>">
     <?php endif; ?>
     <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="css/style.css?v=1.4">
     <link rel="stylesheet" href="css/footer-fix.css?v=1.0">
     <style>
         .page-content {

@@ -12,6 +12,9 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+    max-width: 100%;
 }
 
 * {
@@ -28,6 +31,19 @@ body {
     line-height: 1.6;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+    max-width: 100%;
+    touch-action: pan-y;
+}
+
+img,
+svg,
+video,
+iframe,
+canvas {
+    max-width: 100%;
+    height: auto;
 }
 
 .nav-contact {
@@ -103,6 +119,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
+    min-width: 0;
 }
 
 .logo {
@@ -111,6 +129,7 @@ header {
     color: var(--primary);
     text-decoration: none;
     letter-spacing: -0.5px;
+    min-width: 0;
 }
 
 nav {
@@ -257,8 +276,9 @@ nav a.active {
     margin: 0 auto;
     padding: 0 2rem;
     display: grid;
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
     gap: 3rem;
+    width: 100%;
 }
 
 .main-content {
@@ -506,16 +526,19 @@ footer {
     padding: 3rem 2rem 0;
     text-align: left;
     color: var(--text-main);
+    overflow-x: clip;
 }
 
 .site-footer-inner {
     max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 1.5rem;
     text-align: center;
+    min-width: 0;
 }
 
 .site-footer-brand {
@@ -714,6 +737,8 @@ footer {
         align-items: center !important;
         gap: 10px !important;
         padding: 0.5rem 1rem !important;
+        width: 100%;
+        max-width: 100%;
     }
 
     .mobile-header-extras {
@@ -721,7 +746,8 @@ footer {
     }
 
     .logo {
-        flex: 1;
+        flex: 1 1 auto;
+        min-width: 0;
         display: flex !important;
         align-items: center !important;
         gap: 8px !important;
@@ -732,6 +758,13 @@ footer {
         display: flex !important;
         flex-direction: column !important;
         text-align: left;
+        min-width: 0;
+    }
+
+    .logo div span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
     }
 
     nav {
@@ -1026,6 +1059,69 @@ footer {
         -webkit-line-clamp: 2;
         -webkit-box-orient: vertical;
         overflow: hidden;
+    }
+}
+
+/* Anti-overflow horizontal: seluruh konten muat satu layar */
+@media (max-width: 768px) {
+    .container,
+    .main-content,
+    .hero,
+    .hero-content,
+    .hero-text,
+    .hero-image-wrapper,
+    .teacher-grid,
+    .kegiatan-grid,
+    .post-card,
+    .akre-wrap,
+    .akre-intro,
+    .akre-row,
+    .akre-row-body,
+    .site-footer-inner,
+    .site-footer-brand {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .teacher-grid,
+    .kegiatan-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .hero-content {
+        flex-wrap: wrap !important;
+    }
+
+    .hero-text,
+    .hero-image-wrapper {
+        flex: 1 1 100% !important;
+    }
+
+    .hero-badge {
+        position: static;
+        min-width: 0;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .post-card,
+    .teacher-card,
+    .kegiatan-card {
+        overflow-wrap: anywhere;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+    pre,
+    code {
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
     }
 }
 
