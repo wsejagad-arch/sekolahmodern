@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 require_once 'config/database.php';
 
 $query = isset($_GET['q']) ? $conn->real_escape_string($_GET['q']) : '';
@@ -104,7 +104,7 @@ if (!empty($query)) {
 
         <?php if (empty($post_results) && empty($guru_results)): ?>
             <div style="text-align: center; padding: 5rem 2rem; background: white; border-radius: 24px; border: 1px solid var(--border);">
-                <div style="font-size: 4rem; margin-bottom: 1.5rem;">🔍</div>
+                <div style="font-size: 4rem; margin-bottom: 1.5rem;">ðŸ”</div>
                 <h2>Tidak ditemukan hasil.</h2>
                 <p style="color: var(--text-muted);">Coba kata kunci lain atau periksa ejaan Anda.</p>
                 <a href="index.php" class="btn" style="display: inline-block; margin-top: 2rem;">Kembali ke Beranda</a>
@@ -157,9 +157,7 @@ if (!empty($query)) {
         <?php endif; ?>
     </div>
 
-    <footer>
-        <p><?= $setting['site_footer'] ?></p>
-    </footer>
+    <?php include_once __DIR__ . '/includes/site_footer.php'; ?>
 
     <?php include 'includes/mobile_nav.php'; ?>
 </body>

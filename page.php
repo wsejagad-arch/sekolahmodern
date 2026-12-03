@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 require_once 'config/database.php';
 
 $slug = isset($_GET['slug']) ? $conn->real_escape_string($_GET['slug']) : '';
@@ -130,15 +130,7 @@ $setting = $setRes->fetch_assoc();
         </div>
     </main>
 
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; <?= date('Y') ?> <?= htmlspecialchars($setting['site_name']) ?>. All rights reserved.</p>
-            <div style="margin-top: 10px; font-size: 0.9rem;">
-                <a href="privacy.php" style="color: #94a3b8; text-decoration: none; margin: 0 10px;">Kebijakan Privasi</a>
-                <a href="logsman1s" style="color: #94a3b8; text-decoration: none; margin: 0 10px;">Login Admin</a>
-            </div>
-        </div>
-    </footer>
+    <?php include_once __DIR__ . '/includes/site_footer.php'; ?>
 
     <script>
         function toggleMobileMenu() {
