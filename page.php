@@ -79,6 +79,7 @@ $setting = $setRes->fetch_assoc();
                     <a href="index.php">Beranda</a>
                     <a href="guru.php">Profil Guru</a>
                     <a href="kegiatan.php">Kegiatan</a>
+                    <a href="akreditasi.php">Akreditasi</a>
                     <?php 
                     // Tampilkan menu halaman dinamis
                     $menuRes = $conn->query("SELECT title, slug FROM pages WHERE show_in_menu = 1 ORDER BY id ASC");
@@ -103,6 +104,7 @@ $setting = $setRes->fetch_assoc();
         <a href="index.php">Beranda</a>
         <a href="guru.php">Profil Guru</a>
         <a href="kegiatan.php">Kegiatan</a>
+        <a href="akreditasi.php">Akreditasi</a>
         <?php 
         if($menuRes && $menuRes->num_rows > 0) {
             $menuRes->data_seek(0);

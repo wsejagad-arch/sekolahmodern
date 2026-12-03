@@ -1,0 +1,343 @@
+/*
+ * Halaman Data Akreditasi
+ * Gaya dokumen: tipografi tegas, garis tipis, tanpa ornamen dekoratif.
+ */
+
+.akre-page {
+    padding: 2.5rem 0 5rem;
+}
+
+.akre-wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* --- Breadcrumb --- */
+.akre-crumb {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+}
+
+.akre-crumb a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.akre-crumb a:hover {
+    color: var(--primary);
+}
+
+/* --- Intro --- */
+.akre-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: start;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.akre-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 0.9rem;
+}
+
+.akre-intro h1 {
+    font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+}
+
+.akre-lede {
+    font-size: 0.98rem;
+    line-height: 1.75;
+    color: var(--text-muted);
+    max-width: 62ch;
+}
+
+.akre-facts {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    border-top: 1px solid var(--border);
+}
+
+.akre-facts > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.akre-facts dt {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    letter-spacing: 0.01em;
+}
+
+.akre-facts dd {
+    margin: 0;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: right;
+    color: var(--text-main);
+}
+
+/* --- List header --- */
+.akre-list {
+    margin-top: 3rem;
+}
+
+.akre-list-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+}
+
+.akre-list-head h2 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text-main);
+}
+
+.akre-list-head p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* --- Rows --- */
+.akre-rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--border);
+}
+
+.akre-row {
+    display: grid;
+    grid-template-columns: 148px minmax(0, 1fr) auto;
+    gap: 2rem;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.akre-row-period {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    align-items: flex-start;
+}
+
+.akre-period {
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text-main);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.akre-tag {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.22rem 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text-muted);
+    background: #f1f5f9;
+}
+
+.akre-tag-live {
+    color: #15803d;
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.akre-row-body h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.35rem;
+    letter-spacing: -0.01em;
+}
+
+.akre-desc {
+    font-size: 0.87rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    max-width: 60ch;
+    margin-bottom: 0.9rem;
+}
+
+.akre-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 2rem;
+    margin: 0;
+}
+
+.akre-meta > div {
+    display: flex;
+    gap: 0.4rem;
+    align-items: baseline;
+    font-size: 0.78rem;
+}
+
+.akre-meta dt {
+    color: var(--text-muted);
+}
+
+.akre-meta dt::after {
+    content: ":";
+}
+
+.akre-meta dd {
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* --- Actions --- */
+.akre-row-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.akre-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.55rem 1.1rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.akre-btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border: 1px solid var(--primary);
+}
+
+.akre-btn-primary:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+.akre-btn-ghost {
+    background: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--border);
+}
+
+.akre-btn-ghost:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.akre-btn:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* --- Empty & note --- */
+.akre-empty {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    background: var(--card-bg);
+    margin-top: 1.5rem;
+}
+
+.akre-empty h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.akre-empty p {
+    font-size: 0.87rem;
+    color: var(--text-muted);
+}
+
+.akre-note {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+    max-width: 78ch;
+}
+
+/* --- Responsif --- */
+@media (max-width: 900px) {
+    .akre-intro {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .akre-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .akre-row-period {
+        flex-direction: row;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .akre-row-actions {
+        flex-direction: row;
+    }
+
+    .akre-row-actions .akre-btn {
+        flex: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .akre-wrap {
+        padding: 0 1rem;
+    }
+
+    .akre-page {
+        padding-top: 1.5rem;
+    }
+
+    .akre-crumb {
+        margin-bottom: 1.75rem;
+    }
+
+    .akre-btn {
+        padding: 0.6rem 0.9rem;
+    }
+}
